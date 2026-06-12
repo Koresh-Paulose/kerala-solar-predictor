@@ -18,3 +18,4 @@ View your app in AI Studio: https://ai.studio/apps/088f94ed-0757-469d-9fbf-d64b1
 2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
 3. Run the app:
    `npm run dev`
+# kerala-solar-predictor

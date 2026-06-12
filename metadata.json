@@ -1,0 +1,6 @@
+{
+  "name": "Kerala Solar Predictor",
+  "description": "A solar energy generation prediction application for Kerala districts powered by NASA meteorology data and temperature-adjusted PV cell forecasting models.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

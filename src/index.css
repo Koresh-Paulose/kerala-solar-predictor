@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', sans-serif;
+  --font-mono: 'JetBrains Mono', 'Courier New', Courier, monospace;
+  --font-serif: 'Georgia', serif;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: #E4E3E0; /* cement raw paper BG */
+  color: #141414; /* deep dark ink text */
+}
+
+/* Brutalist raw lines and borders */
+.border-custom {
+  border: 1px solid #141414;
+}
+
+.border-custom-dashed {
+  border: 1px dashed #141414;
+}
+
+/* Custom interactive item hover styling mapping high-density grid rows */
+.data-row {
+  border-bottom: 1px solid #141414;
+  transition: all 0.15s ease-in-out;
+}
+
+.data-row:hover {
+  background-color: #141414;
+  color: #E4E3E0;
+}
+
+/* Scrollbar customization aligning with retro industrial software terminal */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #D6D4D0;
+  border-left: 1px solid #141414;
+}
+::-webkit-scrollbar-thumb {
+  background: #141414;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #343434;
+}
+
